@@ -1,4 +1,4 @@
-<div align="center">
+<div align="center" style="border: none; outline: none;">
 
 <br><br>
 
@@ -6,19 +6,17 @@
   <i>Aku tidak perlu memenangkan apa yang bukan milikku</i>
 </p>
 
-<br>
+<br><br>
 
 <p>
   <sub>Let's connect and create something meaningful together.</sub>
 </p>
 
-<br>
+<br><br>
 
-<h1>❀　✾　❁　✾　❀</h1>
-
-<br>
-
-<br>
+<p>
+  ✿　❀　✿　❀　✿
+</p>
 
 <br>
 

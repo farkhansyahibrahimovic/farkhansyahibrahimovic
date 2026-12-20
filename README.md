@@ -1,24 +1,21 @@
 <div align="center">
 
-<!-- FLORAL ANIMATION -->
-<img src="./assets/flower-animation.gif" width="100%" alt="Monochrome blooming flowers"/>
+<br>
 
-<br><br>
+<h1>✿</h1>
 
-<!-- MINIMALIST DECORATION -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=2&section=header" width="45%"/>
+<br>
 
-<br><br>
-
-<!-- CLOSING MESSAGE -->
-<p align="center">
-  <i>
-    <samp>Aku tidak perlu memenangkan apa yang bukan milikku</samp>
-  </i>
+<p>
+  <i>Aku tidak perlu memenangkan apa yang bukan milikku</i>
 </p>
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=2&section=footer" width="45%"/>
+<p>
+  <sub>Let's connect and create something meaningful together.</sub>
+</p>
+
+<br>
 
 </div>

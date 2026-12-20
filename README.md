@@ -6,13 +6,13 @@
   <i>Aku tidak perlu memenangkan apa yang bukan milikku</i>
 </p>
 
-<br><br>
+<br>
 
 <p>
   <sub>Let's connect and create something meaningful together.</sub>
 </p>
 
-<br><br>
+<br>
 
 <p>
   ✿　❀　✿　❀　✿
